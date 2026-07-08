@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+/home/akai/eclipse-workspace/research/.metadata/.plugins/org.eclipse.jdt.core
+1865797976.index
+896066638.index
+2141704025.index
